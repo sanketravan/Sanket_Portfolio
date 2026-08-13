@@ -1,0 +1,8 @@
+@"
+node_modules/
+dist/
+.env
+.env.local
+.replit-artifact/
+package.replit-backup.json
+"@ | Out-File -Encoding utf8 .gitignore
